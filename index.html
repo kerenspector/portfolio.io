@@ -1,0 +1,213 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Keren Spector Portfolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+    <style>
+
+    /* PURPLE THEME */
+    .wrapper.style1 {
+        background: linear-gradient(135deg, #120a24, #2a1450);
+    }
+    .wrapper.style2 {
+        background: linear-gradient(135deg, #2a1450, #3d1c6b);
+    }
+    .wrapper.style3 {
+        background: linear-gradient(135deg, #3d1c6b, #5b2a86);
+    }
+
+    h1, h2 {
+        color: #e0c3fc;
+    }
+
+    p {
+        color: #d6b3ff;
+    }
+
+    #sidebar {
+        background: #140a24;
+    }
+
+    #sidebar a {
+        color: #b799ff;
+    }
+
+    #sidebar a:hover {
+        color: white;
+    }
+
+    /* BUTTON */
+    .project-button {
+        display: inline-block;
+        padding: 12px 28px;
+        margin-top: 20px;
+        border-radius: 25px;
+        background: linear-gradient(135deg, #7b2ff7, #c084fc);
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .project-button:hover {
+        transform: scale(1.05);
+        background: linear-gradient(135deg, #a855f7, #e0c3fc);
+    }
+
+    /* SPLIT LAYOUT */
+    .split-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 100%;
+        gap: 60px;
+    }
+
+    .image-side {
+        flex: 1;
+    }
+
+    .image-side img {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .text-side {
+        flex: 1;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+        .split-section {
+            flex-direction: column;
+        }
+    }
+
+    </style>
+</head>
+
+<body class="is-preload">
+
+<!-- SIDEBAR -->
+<section id="sidebar">
+    <div class="inner">
+        <nav>
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#basic">Basic SQL</a></li>
+                <li><a href="#advanced">Advanced SQL</a></li>
+                <li><a href="#python">Python</a></li>
+                <li><a href="#powerbi">Power BI</a></li>
+            </ul>
+        </nav>
+    </div>
+</section>
+
+<!-- WRAPPER -->
+<div id="wrapper">
+
+<!-- INTRO -->
+<section id="intro" class="wrapper style1 fullscreen fade-up">
+    <div class="inner">
+        <h1>Keren Spector's Portfolio</h1>
+        <p>Data Analyst</p>
+    </div>
+</section>
+
+<!-- BASIC SQL -->
+<section id="basic" class="wrapper style2 fullscreen fade-up">
+    <div class="inner split-section">
+
+        <div class="image-side">
+            <img src="images/pic01.jpg" alt="Basic SQL Project">
+        </div>
+
+        <div class="text-side">
+            <h2>Basic SQL Project: Airport Database</h2>
+            <p>
+                The dataset integrates flight, booking, airport, and airline data 
+                to support multi-dimensional analysis of operations, revenue, and customer behavior.
+            </p>
+            <a href="https://github.com/kerenspector/project_files/blob/main/Ben_Gurion_Airport_project_john_bryce.sql%203.sql" class="project-button" target="_blank" rel="noopener noreferrer">The Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ADVANCED SQL -->
+<section id="advanced" class="wrapper style3 fullscreen fade-up">
+    <div class="inner split-section">
+
+        <div class="image-side">
+            <img src="images/pic02.jpg" alt="Advanced SQL Project">
+        </div>
+
+        <div class="text-side">
+            <h2>Advanced SQL</h2>
+            <p>
+                Advanced SQL queries including joins, window functions, and performance optimization.
+            </p>
+            <a href="https://github.com/kerenspector/project_files/blob/main/sql_excersie_project_john_bryce.sql" class="project-button" target="_blank" rel="noopener noreferrer">The Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PYTHON -->
+<section id="python" class="wrapper style2 fullscreen fade-up">
+    <div class="inner split-section">
+
+        <div class="image-side">
+            <img src="images/pic03.jpg" alt="Python Project">
+        </div>
+
+        <div class="text-side">
+            <h2>Python Project: Developer Burnout Analysis</h2>
+            <p>
+                Analyzing developer burnout using Python and pandas to explore how stress,
+                workload, and lifestyle factors impact productivity and performance.
+            </p>
+            <a href="https://github.com/kerenspector/project_files/blob/main/johnBryceProject3.ipynb" class="project-button" target="_blank" rel="noopener noreferrer">The Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- POWER BI -->
+<section id="powerbi" class="wrapper style3 fullscreen fade-up">
+    <div class="inner split-section">
+
+        <div class="image-side">
+            <img src="images/pic04.jpg" alt="Power BI Dashboard">
+        </div>
+
+        <div class="text-side">
+            <h2>Power BI Dashboard</h2>
+            <p>
+                An interactive dashboard analyzing airline operations across flights,
+                revenue, customer behavior, and booking trends to deliver actionable insights.
+            </p>
+            <a href="https://github.com/kerenspector/project_files/blob/main/AirlineDataAnalysisPDF.pdf" class="project-button" target="_blank" rel="noopener noreferrer">The Project</a>
+        </div>
+
+    </div>
+</section>
+
+</div>
+
+<!-- SCRIPTS -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
